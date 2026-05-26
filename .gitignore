@@ -1,0 +1,12 @@
+# binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+# OS / editor
+.DS_Store
+# internal build/wave reports — not for the public SDK repo
+*_REPORT.md
